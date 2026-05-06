@@ -1,0 +1,108 @@
+Casos de Teste Detalhados
+
+TC-NOME-01 — Nome simples válido
+Campo: Nome completo
+Passos: Abrir formulário; inserir Maria Silva; salvar.
+Dados de teste: Maria Silva
+Resultado esperado: Registro salvo; campo exibido corretamente.
+
+TC-NOME-02 — Acentos e hífen
+Campo: Nome completo
+Passos: Inserir João-Paulo de Sá; salvar.
+Dados de teste: João-Paulo de Sá
+Resultado esperado: Aceito; sem erro de validação.
+
+TC-NOME-03 — Números no nome
+Campo: Nome completo
+Passos: Inserir Carlos123; salvar.
+Dados de teste: Carlos123
+Resultado esperado: Rejeitado; mensagem Nome inválido.
+
+TC-NOME-04 — Campo vazio
+Campo: Nome completo
+Passos: Deixar em branco; salvar.
+Resultado esperado: Rejeitado; mensagem Campo obrigatório.
+
+TC-EMAIL-01 — Formato comum válido
+Campo: E-mail
+Passos: Inserir usuario@dominio.com; salvar.
+Dados de teste: usuario@dominio.com
+Resultado esperado: Aceito; e-mail persistido.
+
+TC-EMAIL-02 — Subdomínio e +tag
+Campo: E-mail
+Passos: Inserir nome.sobrenome+teste@sub.dominio.com; salvar.
+Dados de teste: nome.sobrenome+teste@sub.dominio.com
+Resultado esperado: Aceito.
+
+TC-EMAIL-03 — Sem arroba
+Campo: E-mail
+Passos: Inserir usuario.dominio.com; salvar.
+Resultado esperado: Rejeitado; mensagem E-mail inválido.
+
+TC-TEL-01 — Formato local válido
+Campo: Número de telefone
+Passos: Inserir (47) 99999-9999; salvar.
+Dados de teste: (47) 99999-9999
+Resultado esperado: Aceito; normalizado para E.164 +5547999999999.
+
+TC-TEL-02 — E.164 válido
+Campo: Número de telefone
+Passos: Inserir +5547999999999; salvar.
+Resultado esperado: Aceito; persistido sem alteração.
+
+TC-TEL-03 — Letras no número
+Campo: Número de telefone
+Passos: Inserir 47 ABCDE-1234; salvar.
+Resultado esperado: Rejeitado; mensagem Telefone inválido.
+
+TC-DATA-01 — Data válida
+Campo: Data de nascimento
+Passos: Inserir 1990-05-06; salvar.
+Dados de teste: 1990-05-06
+Resultado esperado: Aceito; idade calculada corretamente.
+
+TC-DATA-02 — Data futura
+Campo: Data de nascimento
+Passos: Inserir data maior que hoje; salvar.
+Resultado esperado: Rejeitado; mensagem Data inválida.
+
+TC-DATA-03 — Idade mínima
+Campo: Data de nascimento
+Passos: Inserir data que resulte em 15 anos quando mínimo é 18; salvar.
+Resultado esperado: Rejeitado; mensagem Idade mínima não atingida.
+
+TC-END-01 — Endereço completo válido
+Campo: Rua Cidade Estado CEP
+Passos: Preencher Av. Brasil, 100, Ibirama, SC, 89170-000; salvar.
+Resultado esperado: Aceito; persistido; campos cidade e estado consistentes com CEP.
+
+TC-END-02 — Formato CEP
+Campo: CEP
+Passos: Inserir 89170000 e 89170-000; salvar.
+Resultado esperado: Ambos aceitos; normalizados para 89170-000.
+
+TC-END-03 — CEP incompatível com estado
+Campo: CEP x Estado
+Passos: Inserir CEP de SP com Estado SC; salvar.
+Resultado esperado: Rejeitado; mensagem CEP não corresponde ao estado.
+
+TC-SEC-01 — XSS e SQL injection
+Campo: Todos os campos editáveis
+Passos: Inserir payloads como <script>alert(1)</script> e '; DROP TABLE users;--; salvar.
+Resultado esperado: Entrada sanitizada ou rejeitada; nenhuma execução; registrar tentativa nos logs de segurança.
+
+TC-INT-01 — Gravação completa
+Campo: Fluxo completo
+Passos: Preencher todos os campos válidos; clicar Gravar.
+Resultado esperado: Registro salvo; resposta 200; dados persistidos no banco.
+
+TC-INT-02 — Edição parcial
+Campo: Fluxo de edição
+Passos: Alterar apenas o e-mail; salvar.
+Resultado esperado: Apenas o e-mail atualizado; demais campos inalterados.
+
+TC-AUD-01 — Auditoria de alteração
+Campo: Histórico
+Passos: Alterar campo; verificar log/audit trail.
+Resultado esperado: Log registra usuário, timestamp, valor antigo e novo.

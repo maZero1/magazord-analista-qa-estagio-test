@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TLote_GNRE xmlns="http://www.gnre.pe.gov.br" versao="2.00">
+    <guias>
+        <TDadosGNRE versao="2.00">
+            <ufFavorecida>SE</ufFavorecida>
+            <tipoGnre>0</tipoGnre>
+            <contribuinteEmitente>
+                <identificacao>
+                    <CNPJ>17637*********</CNPJ> ## dados mocados
+                </identificacao>
+                <razaoSocial>Teste Ltda</razaoSocial>
+                <endereco>Rua Emilio Paulo Pilz</endereco>
+                <municipio>15802</municipio>
+                <uf>SC</uf>
+                <cep>89280831</cep>
+            </contribuinteEmitente>
+            <itensGNRE>
+                <item>
+                    <receita>100102</receita>
+                    <documentoOrigem tipo="10">581</documentoOrigem>
+                    <referencia>
+                        <mes>05</mes>
+                        <ano>2023</ano>
+                    </referencia>
+                    <dataVencimento>2024-01-11</dataVencimento> ## dados parecem estar diferentes do caso de teste
+                    <valor tipo="11">491.80</valor>
+                    <contribuinteDestinatario>
+                        <identificacao>
+                            <CNPJ>05578765000127</CNPJ>
+                        </identificacao>
+                        <razaoSocial>QUALITY BRINDES LTDA</razaoSocial>
+                        <municipio>00308</municipio>
+                    </contribuinteDestinatario>
+                    <camposExtras>
+                        <campoExtra>
+                            <codigo>77</codigo>
+                            <valor>42230517637*********55005000000**1000015949</valor>
+                        </campoExtra>
+                    </camposExtras>
+                </item>
+            </itensGNRE>
+            <valorGNRE>491.80</valorGNRE>
+            <dataPagamento>2024-01-11</dataPagamento>
+        </TDadosGNRE>
+    </guias>
+</TLote_GNRE>

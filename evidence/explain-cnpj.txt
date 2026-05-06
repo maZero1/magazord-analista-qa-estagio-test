@@ -1,0 +1,1 @@
+CNPJ contém '*' e não tem 14 dígitos numéricos.
