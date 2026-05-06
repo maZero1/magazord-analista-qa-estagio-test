@@ -25,7 +25,7 @@ A importação falhou com erro código 700, campo item_referencia: "Referencia d
 
 ## Problemas encontrados
 1. **CNPJ mascarado**
-   Evidência: evidence/problem-cnpj.txt → <CNPJ>17637*********</CNPJ>  
+   Evidência: evidence/problem-cnpj.txt → <CNPJ>17637*********</CNPJ>   
    Impacto técnico: XSD exige 14 dígitos numéricos; validação falha.
    Correção sugerida: substituir por CNPJ numérico de 14 dígitos; revalidar.
    Observação: notei que um CNPJ está mocado e o outro não, isso me gerou dúvida e me fez apontar isso como erro
