@@ -24,7 +24,7 @@ Passos: Deixar em branco; salvar.
 Resultado esperado: Rejeitado; mensagem Campo obrigatório.
 
 TC-EMAIL-01 — Formato comum válido
-Campo: E-mail
+Campo: E-mail 
 Passos: Inserir usuario@dominio.com; salvar.
 Dados de teste: usuario@dominio.com
 Resultado esperado: Aceito; e-mail persistido.
