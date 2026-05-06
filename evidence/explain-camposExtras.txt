@@ -1,1 +1,1 @@
-camposExtras.valor contém '*' e concatenação sem formato claro. 
+camposExtras.valor contém '*' e concatenação sem formato claro.  
